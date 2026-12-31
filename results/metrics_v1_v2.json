@@ -1,0 +1,24 @@
+{
+  "v1": {
+    "iou_threshold": 0.5,
+    "n_signs": 4826,
+    "n_predictions": 5127,
+    "detection_recall": 0.9121,
+    "detection_precision": 0.8586,
+    "end_to_end_recall": 0.8732,
+    "end_to_end_precision": 0.8219,
+    "end_to_end_recall_rare": 0.7316,
+    "end_to_end_recall_common": 0.8858
+  },
+  "v2": {
+    "iou_threshold": 0.5,
+    "n_signs": 4826,
+    "n_predictions": 5127,
+    "detection_recall": 0.9121,
+    "detection_precision": 0.8586,
+    "end_to_end_recall": 0.8786,
+    "end_to_end_precision": 0.827,
+    "end_to_end_recall_rare": 0.7924,
+    "end_to_end_recall_common": 0.8863
+  }
+}
