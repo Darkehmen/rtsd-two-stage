@@ -1,0 +1,17 @@
+{
+  "python": "3.13.18",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "torch_threads": 1,
+  "packages": {
+    "ultralytics": "8.4.264",
+    "torch": "2.14.1+cpu",
+    "onnx": "1.24.0",
+    "onnxruntime": "1.32.0",
+    "onnxslim": "0.1.101",
+    "numpy": "2.4.6",
+    "opencv-python": "5.1.0.95",
+    "scipy": "1.16.3",
+    "pandas": "2.2.3",
+    "pyyaml": "6.0.5"
+  }
+}

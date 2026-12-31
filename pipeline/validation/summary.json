@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "classifier_ok": true,
+  "detector_ok": true,
+  "pipeline_ok": true,
+  "n_frames": 50,
+  "n_crops": 300,
+  "criteria": {
+    "iou_min": 0.99,
+    "confidence_atol": 0.0001,
+    "no_unmatched": true,
+    "same_classes": true
+  },
+  "classifier_max_abs_diff": 3.4570693969726562e-06,
+  "pipeline_frames_passed": 50,
+  "note": "Выборочная проверка совпадения, не оценка качества по разметке."
+}
